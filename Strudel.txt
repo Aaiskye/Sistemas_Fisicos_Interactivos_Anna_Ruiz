@@ -1,0 +1,8 @@
+stack(
+  s("ace_ht ~ ~ [~ ace_ht] , ~ sn:2 ~ ~").gain(0.9), // base ritmica 
+  s("ace_lt*8").gain(0.4).pan(rand), 
+
+  note("<d3:m9 ~ a3:m7 ~>").s("sine").decay(1.5).room(0.8).gain(0.8), //acordes base + reverb
+  note("<d2 ~ a1 ~>").s("gm_acoustic_bass").decay(1).lpf(300), //bajo
+  note("~ f3 a3 [~ c4] ~ d4 ~ ~").s("triangle").decay(2).room(0.6).gain(0.9)//melodia + reverb
+).cpm(75)
